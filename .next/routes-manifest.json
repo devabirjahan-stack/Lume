@@ -40,6 +40,12 @@
       "regex": "^/_not\\-found(?:/)?$",
       "routeKeys": {},
       "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/shop/women",
+      "regex": "^/shop/women(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/shop/women(?:/)?$"
     }
   ],
   "dataRoutes": [],

@@ -1,24 +1,24 @@
-import {
-  BenefitsBar,
-  BestSellers,
-  CategoryGrid,
-  Footer,
-  Header,
-  Hero,
-  SaleBanner,
-} from "../components/home";
+import Header from "../components/layout/Header";
+import Footer from "../components/layout/Footer";
+import Hero from "../components/home/Hero";
+import CategoryGrid from "../components/home/CategoryGrid";
+import BestSellers from "../components/home/BestSellers";
+import SaleBanner from "../components/home/SaleBanner";
+import BenefitsBar from "../components/home/BenefitsBar";
 
-// The homepage. It just puts all the sections in order.
+// Home page: just puts the sections in order.
 export default function HomePage() {
   return (
-    <main>
-      <Header />
-      <Hero />
-      <CategoryGrid />
-      <BestSellers />
-      <SaleBanner />
-      <BenefitsBar />
+    <>
+      <Header activeLink="Shop" />
+      <main>
+        <Hero />
+        <CategoryGrid />
+        <BestSellers />
+        <SaleBanner />
+        <BenefitsBar />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

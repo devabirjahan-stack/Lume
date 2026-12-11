@@ -106,7 +106,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\User\\Documents\\Default Project\\mission impossible",
+    "outputFileTracingRoot": "C:\\Users\\Ayaan\\Desktop\\Mission\\Lume-main\\Lume-main",
     "enablePrerenderSourceMaps": true,
     "cacheComponents": false,
     "cacheLife": {
@@ -343,12 +343,12 @@ self.__SERVER_FILES_MANIFEST={
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.js",
     "turbopack": {
-      "root": "C:\\Users\\User\\Documents\\Default Project\\mission impossible"
+      "root": "C:\\Users\\Ayaan\\Desktop\\Mission\\Lume-main\\Lume-main"
     },
-    "repoRoot": "C:\\Users\\User\\Documents\\Default Project\\mission impossible",
+    "repoRoot": "C:\\Users\\Ayaan\\Desktop\\Mission\\Lume-main\\Lume-main",
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\User\\Documents\\Default Project\\mission impossible",
+  "appDir": "C:\\Users\\Ayaan\\Desktop\\Mission\\Lume-main\\Lume-main",
   "relativeAppDir": "",
   "files": [
     ".next\\package.json",

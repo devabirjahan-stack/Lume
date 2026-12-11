@@ -1,0 +1,38 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/shop/layout,_N_T_/shop/women/layout,_N_T_/shop/women/page,_N_T_/shop/women"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/shop/women/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 96,
+            "slots": {
+              "children": {
+                "hints": 160,
+                "slots": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/38e746f535f30c70c913259bb5ebb7941423d699014e16832f567d3c127771cb/$/shop/women",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/shop/women/page"
+    },
+    "isFallback": false
+  }
+}

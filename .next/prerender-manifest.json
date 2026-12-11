@@ -5,7 +5,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 61910,
+      "htmlSize": 95679,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -85,13 +85,41 @@
         "x-next-revalidated-tags",
         "x-next-revalidate-tag-token"
       ]
+    },
+    "/shop/women": {
+      "routeType": "page",
+      "response": "complete",
+      "compute": "static",
+      "htmlSize": 79925,
+      "experimentalBypassFor": [
+        {
+          "type": "header",
+          "key": "next-action"
+        },
+        {
+          "type": "header",
+          "key": "content-type",
+          "value": "multipart/form-data;.*"
+        }
+      ],
+      "initialRevalidateSeconds": false,
+      "srcRoute": "/shop/women",
+      "dataRoute": "/shop/women.rsc",
+      "allowHeader": [
+        "host",
+        "x-matched-path",
+        "x-prerender-revalidate",
+        "x-prerender-revalidate-if-generated",
+        "x-next-revalidated-tags",
+        "x-next-revalidate-tag-token"
+      ]
     }
   },
   "dynamicRoutes": {},
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "2ec62ee4bdfe58b2c315f5910b68749c",
-    "previewModeSigningKey": "de451a40d87cd02f6fd345ca9ef7481775a85e51a6f92a29f8aaf32708909e34",
-    "previewModeEncryptionKey": "f014325ef5946933a1facfbbefa43296c25e57c5b45252aa0b528a9d273bb7f2"
+    "previewModeId": "977306b604848e09ed4a31edf38c98db",
+    "previewModeSigningKey": "81afd2ef08d9b1b35f700aafeedcf1b11390905d43e46333690632cfb56e35f4",
+    "previewModeEncryptionKey": "5d5999a0647d40347d280afaeb108e16d1fc98775ddd8a2cecb34e1205717c45"
   }
 }
